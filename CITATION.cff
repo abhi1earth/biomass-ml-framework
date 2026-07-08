@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. A journal citation will be added here once the associated manuscript is published."
+type: software
+title: "9-Model ML Framework for Biomass Prediction with 4-Layer Validation"
+authors:
+  - family-names: "Chakraborty"
+    given-names: "Abhishek"
+    affiliation: "YP-I, ICAR - Indian Grassland and Fodder Research Institute (IGFRI)"
+  - family-names: "Ghosh"
+    given-names: "Avijit"
+    affiliation: "Scientist, ICAR - Indian Grassland and Fodder Research Institute (IGFRI)"
+repository-code: "https://github.com/abhi1earth/biomass-ml-framework"
+license: CC-BY-NC-4.0
+version: 0.1.0
+date-released: "2026-07-08"
+keywords:
+  - machine learning
+  - remote sensing
+  - biomass prediction
+  - grassland ecology
+  - random forest
+  - xgboost
+  - model validation
