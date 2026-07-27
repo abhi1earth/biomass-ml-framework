@@ -88,15 +88,22 @@ Each module in `R/` is self-contained:
 * Add a metric → extend `calc\_metrics()` in `R/metrics.R`
 * Add a plot → add a function to `R/plots.R`
 
-## Citation \& attribution
+## Citation & Attribution
 
-Developed by **Abhishek Chakraborty**, YP-I, ICAR-IGFRI, with methodological input
-from the project PI, **Dr. Avijit Ghosh,** Scientist, ICAR-IGFRI. See `CITATION.cff` for structured
-citation metadata (GitHub renders this automatically as a "Cite this
-repository" button). If you use or adapt this framework, please credit the
-author and, once available, cite the associated publication.
+Developed by **Abhishek Chakraborty**, Young Professional-I (YP-I), 
+ICAR-IGFRI, under the NASF project **"Natural Grassland Ecosystem 
+Monitoring System for Peninsular and Trans-Himalayan India to Sustain 
+Pastoral Communities"** (Project Code: 1015086), with methodological 
+guidance from the project PI, **Dr. Avijit Ghosh**, Scientist, GSM 
+Division, ICAR-IGFRI.
 
-Questions, collaboration, or permissions beyond the license: **abhi.earth19@gmail.com**
+See CITATION.cff for structured citation metadata.
+
+If you use or adapt this framework, please credit the author and, once 
+available, cite the associated publication.
+
+Questions, collaboration, or permissions beyond the licence:
+**abhi.earth19@gmail.com**
 
 ## License
 
