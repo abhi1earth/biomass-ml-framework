@@ -1,18 +1,39 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below. A journal citation will be added here once the associated manuscript is published."
+message: "If you use this software, please cite it as below. A journal 
+  citation will be added here once the associated manuscript is published."
 type: software
 title: "9-Model ML Framework for Biomass Prediction with 4-Layer Validation"
+
 authors:
   - family-names: "Chakraborty"
     given-names: "Abhishek"
-    affiliation: "YP-I, ICAR - Indian Grassland and Fodder Research Institute (IGFRI)"
+    orcid: "https://orcid.org/0009-0004-4794-4196"
+    affiliation: "Young Professional-I (YP-I), NASF Project (Code: 1015086),
+      ICAR-Indian Grassland and Fodder Research Institute (ICAR-IGFRI)"
+
   - family-names: "Ghosh"
     given-names: "Avijit"
-    affiliation: "Scientist, ICAR - Indian Grassland and Fodder Research Institute (IGFRI)"
+    affiliation: "Scientist, GSM Division, ICAR-Indian Grassland and Fodder
+      Research Institute (ICAR-IGFRI)"
+    alias: "Project PI and Supervisor"
+
 repository-code: "https://github.com/abhi1earth/biomass-ml-framework"
 license: CC-BY-NC-4.0
 version: 0.1.0
 date-released: "2026-07-08"
+
+identifiers:
+  - type: other
+    value: "NASF Project Code: 1015086"
+    description: "Funding project under which this work was developed"
+
+abstract: "A modular R framework for training and rigorously validating 
+  9 machine learning models for vegetation/grassland biomass prediction 
+  using a 4-layer validation approach. Developed under the NASF project 
+  Natural Grassland Ecosystem Monitoring System for Peninsular and 
+  Trans-Himalayan India to Sustain Pastoral Communities 
+  (Project Code: 1015086), ICAR-IGFRI."
+
 keywords:
   - machine learning
   - remote sensing
@@ -21,3 +42,5 @@ keywords:
   - random forest
   - xgboost
   - model validation
+  - NASF
+  - ICAR-IGFRI
