@@ -24,7 +24,7 @@ date-released: "2026-07-08"
 
 identifiers:
   - type: other
-    value: "NASF Project Code: 1015086"
+    value: "NASF Project Code: 10010"
     description: "Funding project under which this work was developed"
 
 abstract: "A modular R framework for training and rigorously validating 
@@ -32,7 +32,7 @@ abstract: "A modular R framework for training and rigorously validating
   using a 4-layer validation approach. Developed under the NASF project 
   Natural Grassland Ecosystem Monitoring System for Peninsular and 
   Trans-Himalayan India to Sustain Pastoral Communities 
-  (Project Code: 1015086), ICAR-IGFRI."
+  (Project Code: 10010), ICAR-IGFRI."
 
 keywords:
   - machine learning
