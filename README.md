@@ -93,7 +93,7 @@ Each module in `R/` is self-contained:
 Developed by **Abhishek Chakraborty**, Young Professional-I (YP-I), 
 ICAR-IGFRI, under the NASF project **"Natural Grassland Ecosystem 
 Monitoring System for Peninsular and Trans-Himalayan India to Sustain 
-Pastoral Communities"** (Project Code: 1015086), with methodological 
+Pastoral Communities"** (Project Code: 10010), with methodological 
 guidance from the project PI, **Dr. Avijit Ghosh**, Scientist, GSM 
 Division, ICAR-IGFRI.
 
@@ -103,7 +103,7 @@ If you use or adapt this framework, please credit the author and, once
 available, cite the associated publication.
 
 Questions, collaboration, or permissions beyond the licence:
-**abhi.earth19@gmail.com**
+**abhishekchakraborty392@gmail.com**
 
 ## License
 
